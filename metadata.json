@@ -1,0 +1,6 @@
+{
+  "name": "নবদিগন্ত ফোরাম",
+  "description": "সদস্যদের হিসাব, ফান্ড, সদস্য তালিকা, নোটিশ ও ব্যবস্থাপনা অ্যাপ (Google Sheets ও Apps Script ব্যাকএন্ড)।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

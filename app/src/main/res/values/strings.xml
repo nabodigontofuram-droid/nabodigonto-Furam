@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">নবদিগন্ত ফোরাম</string>
+    <string name="app_subtitle">সদস্যদের হিসাব ও তথ্য</string>
+    <string name="login_member_id_label">সদস্য আইডি</string>
+    <string name="login_member_id_hint">যেমন: NF-001</string>
+    <string name="login_pin_label">৬ সংখ্যার পিন</string>
+    <string name="login_pin_hint">••••••</string>
+    <string name="login_button">প্রবেশ করুন</string>
+    <string name="logout_button">লগ আউট</string>
+    <string name="server_settings_title">সার্ভার সেটিংস</string>
+    <string name="nav_my_deposits">আমার জমা</string>
+    <string name="nav_fund">ফান্ড</string>
+    <string name="nav_members">সদস্য</string>
+    <string name="nav_notices">নোটিশ</string>
+    <string name="nav_admin">ব্যবস্থাপনা</string>
+    <string name="refresh_cd">তথ্য রিফ্রেশ করুন</string>
+    <string name="settings_cd">সার্ভার সেটিংস</string>
+    <string name="logout_cd">লগ আউট</string>
+</resources>
